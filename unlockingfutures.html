@@ -1,0 +1,1497 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Unlocking Futures | Youth Are Key</title>
+  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brandPurple: {
+              DEFAULT: '#622B8E',
+              light: '#7B3DB0',
+              dark: '#431A66',
+              deep: '#23182E',
+              soft: '#F6F1FA',
+              border: '#EAE0F3',
+              muted: '#5E516B',
+            },
+            brandGold: {
+              DEFAULT: '#B8801C',
+              light: '#C99126',
+              dark: '#9E6810',
+              soft: '#FDF9F0',
+              border: '#EFE2C4',
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'sans-serif'],
+          },
+          boxShadow: {
+            'calm': '0 12px 32px -12px rgba(67, 26, 102, 0.08)',
+            'elevated': '0 24px 48px -16px rgba(67, 26, 102, 0.14)',
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    html, body {
+      max-width: 100%;
+      overflow-x: hidden;
+      font-family: 'Inter', sans-serif;
+      color: #23182E;
+      background-color: #FFFFFF;
+    }
+    h1, h2, h3, h4, .font-display {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+    .site-container {
+      width: 100%;
+      max-width: 1120px;
+      margin-left: auto;
+      margin-right: auto;
+      padding-left: 1.5rem;
+      padding-right: 1.5rem;
+    }
+    .prose-width {
+      max-width: 68ch;
+    }
+    .gold-gradient-bg {
+      background: linear-gradient(135deg, #C99126 0%, #B8801C 55%, #9E6810 100%);
+    }
+    .gold-gradient-text {
+      background: linear-gradient(135deg, #C99126 0%, #B8801C 55%, #9E6810 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .purple-gradient-bg {
+      background: linear-gradient(135deg, #622B8E 0%, #431A66 100%);
+    }
+    /* Auto-Hiding Navigation Bar on Scroll Down */
+    #mainHeader {
+      transition: transform 0.34s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.25s ease;
+      will-change: transform;
+    }
+    #mainHeader.nav-hidden {
+      transform: translateY(-100%);
+    }
+    /* Page Views */
+    .page-view {
+      display: none;
+      animation: pageFadeIn 0.32s ease-out;
+    }
+    .page-view.active-page {
+      display: block;
+    }
+    @keyframes pageFadeIn {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    /* Dropdown hover & focus */
+    .nav-dropdown:hover .nav-dropdown-menu,
+    .nav-dropdown:focus-within .nav-dropdown-menu {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+    }
+    .nav-group-active {
+      color: #622B8E !important;
+      background-color: #F6F1FA;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-brandPurple selection:text-white">
+
+  <!-- ==================== STREAMLINED AUTO-HIDING HEADER (5 CLEAN ITEMS + DONATE) ==================== -->
+  <header id="mainHeader" class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-brandPurple-border">
+    <div class="site-container">
+      <div class="flex items-center justify-between h-20 lg:h-24">
+        <!-- Custom Purple & Gold Unlocking Futures Logo -->
+        <a href="#home" onclick="navigateTo('home'); return false;" class="flex items-center focus:outline-none shrink-0" aria-label="Unlocking Futures — Youth Are Key Home">
+          <svg class="h-14 sm:h-16 w-auto" viewBox="0 0 365 135" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Unlocking Futures Youth Are Key Logo">
+            <defs>
+              <linearGradient id="ufGoldTextGrad" x1="115" y1="62" x2="352" y2="105" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#C99126"/>
+                <stop offset="50%" stop-color="#B8801C"/>
+                <stop offset="100%" stop-color="#9E6810"/>
+              </linearGradient>
+              <radialGradient id="ufPurpleShadow" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#622B8E" stop-opacity="0.72"/>
+                <stop offset="70%" stop-color="#622B8E" stop-opacity="0.25"/>
+                <stop offset="100%" stop-color="#622B8E" stop-opacity="0"/>
+              </radialGradient>
+            </defs>
+            <path d="M51 96.5C30.8 89.2 17 70.1 17 48.2C17 20.4 39.8 2 67.2 2C86.4 2 103.2 12.6 111.5 28.4" stroke="#622B8E" stroke-width="4.2" stroke-linecap="round"/>
+            <ellipse cx="75" cy="119" rx="26" ry="3.8" fill="url(#ufPurpleShadow)"/>
+            <circle cx="71.5" cy="36.5" r="9.2" fill="#622B8E"/>
+            <path d="M63.5 46.5C57.5 49.5 49.5 52.8 42.2 53.5C39.8 53.7 37.5 51.8 36.6 50.4C35.8 49.2 34.4 50.1 35.1 51.5C35.8 52.8 36.9 54.1 36.9 54.1C36.9 54.1 34.6 53.4 33.6 53.6C32.4 53.9 32.6 55.3 33.9 55.6C35.2 55.9 37.2 56.2 37.2 56.2C37.2 56.2 35.4 57.1 35.2 58.1C35.0 59.1 36.3 59.5 37.4 58.7C38.6 57.9 40.3 57.1 42.6 57.1C48.8 57.1 56.2 55.2 61.5 53.8C60.6 62.5 59.5 72.5 60.5 82.8C61.2 90.2 63.4 98.5 64.6 105.8C65.1 108.8 66.8 110.2 67.6 107.6C69.2 102.2 70.6 92.5 71.8 84.5C74.8 92.2 79.4 100.8 84.5 107.8C86.1 110.0 87.8 108.6 87.3 105.9C85.6 96.8 81.8 86.2 79.6 76.8C78.1 70.2 77.6 62.2 78.2 55.5C87.8 53.8 98.6 49.5 106.8 43.2C108.8 41.7 111.5 41.8 113.4 41.4C114.8 41.1 115.2 39.6 113.8 39.4C112.4 39.2 110.5 39.5 110.5 39.5C110.5 39.5 113.2 37.6 114.2 36.6C115.1 35.6 114.1 34.4 112.9 35.2C111.6 36.1 109.6 37.6 109.6 37.6C109.6 37.6 111.4 34.8 111.8 33.5C112.2 32.2 110.8 31.6 109.9 32.8C109.0 34.0 107.6 36.2 107.6 36.2C107.6 36.2 107.9 33.4 107.6 32.2C107.3 31.0 105.8 31.2 105.6 32.5C105.4 34.0 105.1 36.6 103.5 38.2C96.2 44.5 85.4 47.4 75.5 47.4C71.2 47.4 66.8 46.8 63.5 46.5Z" fill="#622B8E"/>
+            <text x="150" y="54" fill="#622B8E" font-family="'Plus Jakarta Sans', 'Inter', sans-serif" font-weight="500" font-size="37" letter-spacing="-0.5">Unlocking</text>
+            <text x="114" y="100" fill="url(#ufGoldTextGrad)" font-family="'Plus Jakarta Sans', 'Inter', sans-serif" font-weight="800" font-size="54" letter-spacing="-1">Futures</text>
+            <text x="228" y="121" fill="#622B8E" font-family="'Plus Jakarta Sans', 'Inter', sans-serif" font-weight="800" font-size="14.5" letter-spacing="0.8">Youth Are Key</text>
+          </svg>
+        </a>
+
+        <!-- 5 Clean Top-Level Navigation Groups -->
+        <nav class="hidden lg:flex items-center gap-2" aria-label="Main Navigation">
+          <a href="#home" data-group="home" onclick="navigateTo('home'); return false;" class="nav-group-btn px-4 py-2.5 rounded-full text-sm font-semibold text-brandPurple-deep hover:text-brandPurple hover:bg-brandPurple-soft transition-colors">
+            Home
+          </a>
+
+          <!-- About (Our Story, FAQ, Testimonials) -->
+          <div class="relative nav-dropdown">
+            <button type="button" data-group="about" onclick="navigateTo('our-story')" class="nav-group-btn px-4 py-2.5 rounded-full text-sm font-semibold text-brandPurple-deep hover:text-brandPurple hover:bg-brandPurple-soft transition-colors flex items-center gap-1.5">
+              About
+              <svg class="w-3.5 h-3.5 opacity-60" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+            </button>
+            <div class="nav-dropdown-menu opacity-0 invisible translate-y-2 transition-all duration-200 absolute left-0 mt-2 w-48 bg-white rounded-2xl shadow-elevated border border-brandPurple-border py-2 z-50">
+              <button type="button" onclick="navigateTo('our-story')" class="w-full text-left px-4 py-2.5 text-sm font-medium text-brandPurple-deep hover:bg-brandPurple-soft hover:text-brandPurple">Our Story</button>
+              <button type="button" onclick="navigateTo('faq')" class="w-full text-left px-4 py-2.5 text-sm font-medium text-brandPurple-deep hover:bg-brandPurple-soft hover:text-brandPurple">FAQ</button>
+              <button type="button" onclick="navigateTo('testimonials')" class="w-full text-left px-4 py-2.5 text-sm font-medium text-brandPurple-deep hover:bg-brandPurple-soft hover:text-brandPurple">Testimonials</button>
+            </div>
+          </div>
+
+          <!-- Programs & Work (Our Services, Our Curriculum, Our Programs) -->
+          <div class="relative nav-dropdown">
+            <button type="button" data-group="work" onclick="navigateTo('our-services')" class="nav-group-btn px-4 py-2.5 rounded-full text-sm font-semibold text-brandPurple-deep hover:text-brandPurple hover:bg-brandPurple-soft transition-colors flex items-center gap-1.5">
+              Programs &amp; Work
+              <svg class="w-3.5 h-3.5 opacity-60" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+            </button>
+            <div class="nav-dropdown-menu opacity-0 invisible translate-y-2 transition-all duration-200 absolute left-0 mt-2 w-52 bg-white rounded-2xl shadow-elevated border border-brandPurple-border py-2 z-50">
+              <button type="button" onclick="navigateTo('our-services')" class="w-full text-left px-4 py-2.5 text-sm font-medium text-brandPurple-deep hover:bg-brandPurple-soft hover:text-brandPurple">Our Services</button>
+              <button type="button" onclick="navigateTo('our-curriculum')" class="w-full text-left px-4 py-2.5 text-sm font-medium text-brandPurple-deep hover:bg-brandPurple-soft hover:text-brandPurple">Our Curriculum</button>
+              <button type="button" onclick="navigateTo('our-programs')" class="w-full text-left px-4 py-2.5 text-sm font-medium text-brandPurple-deep hover:bg-brandPurple-soft hover:text-brandPurple">Our Programs</button>
+            </div>
+          </div>
+
+          <!-- Updates (Events, Blog) -->
+          <div class="relative nav-dropdown">
+            <button type="button" data-group="updates" onclick="navigateTo('events')" class="nav-group-btn px-4 py-2.5 rounded-full text-sm font-semibold text-brandPurple-deep hover:text-brandPurple hover:bg-brandPurple-soft transition-colors flex items-center gap-1.5">
+              Updates
+              <svg class="w-3.5 h-3.5 opacity-60" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+            </button>
+            <div class="nav-dropdown-menu opacity-0 invisible translate-y-2 transition-all duration-200 absolute left-0 mt-2 w-44 bg-white rounded-2xl shadow-elevated border border-brandPurple-border py-2 z-50">
+              <button type="button" onclick="navigateTo('events')" class="w-full text-left px-4 py-2.5 text-sm font-medium text-brandPurple-deep hover:bg-brandPurple-soft hover:text-brandPurple">Events</button>
+              <button type="button" onclick="navigateTo('blog')" class="w-full text-left px-4 py-2.5 text-sm font-medium text-brandPurple-deep hover:bg-brandPurple-soft hover:text-brandPurple">Blog</button>
+            </div>
+          </div>
+
+          <!-- Get Involved (Ways To Contribute, Contact) -->
+          <div class="relative nav-dropdown">
+            <button type="button" data-group="involved" onclick="navigateTo('ways-to-contribute')" class="nav-group-btn px-4 py-2.5 rounded-full text-sm font-semibold text-brandPurple-deep hover:text-brandPurple hover:bg-brandPurple-soft transition-colors flex items-center gap-1.5">
+              Get Involved
+              <svg class="w-3.5 h-3.5 opacity-60" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+            </button>
+            <div class="nav-dropdown-menu opacity-0 invisible translate-y-2 transition-all duration-200 absolute right-0 mt-2 w-52 bg-white rounded-2xl shadow-elevated border border-brandPurple-border py-2 z-50">
+              <button type="button" onclick="navigateTo('ways-to-contribute')" class="w-full text-left px-4 py-2.5 text-sm font-medium text-brandPurple-deep hover:bg-brandPurple-soft hover:text-brandPurple">Ways To Contribute</button>
+              <button type="button" onclick="navigateTo('contact')" class="w-full text-left px-4 py-2.5 text-sm font-medium text-brandPurple-deep hover:bg-brandPurple-soft hover:text-brandPurple">Contact</button>
+            </div>
+          </div>
+        </nav>
+
+        <!-- Single Primary Donate Pill CTA + Mobile Drawer Trigger -->
+        <div class="flex items-center gap-3">
+          <button type="button" onclick="navigateTo('ways-to-contribute', 'donate')" class="px-6 py-2.5 rounded-full text-sm font-bold gold-gradient-bg text-white shadow-calm hover:opacity-95 transition-opacity">
+            Donate
+          </button>
+          <button id="mobileMenuBtn" type="button" aria-label="Toggle Menu" class="lg:hidden p-2.5 rounded-full text-brandPurple hover:bg-brandPurple-soft border border-brandPurple-border">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Clean Mobile Drawer -->
+    <div id="mobileMenu" class="hidden lg:hidden bg-white border-t border-brandPurple-border px-6 py-5 space-y-4 shadow-elevated max-h-[82vh] overflow-y-auto">
+      <div>
+        <button type="button" onclick="closeMobileMenu(); navigateTo('home')" class="block w-full text-left py-2 text-base font-bold text-brandPurple-deep">Home</button>
+      </div>
+      <div class="border-t border-brandPurple-border pt-3 space-y-1.5">
+        <p class="text-xs font-bold uppercase tracking-wider text-brandPurple-muted">About</p>
+        <button type="button" onclick="closeMobileMenu(); navigateTo('our-story')" class="block w-full text-left py-1.5 text-sm font-medium text-brandPurple-deep">Our Story</button>
+        <button type="button" onclick="closeMobileMenu(); navigateTo('faq')" class="block w-full text-left py-1.5 text-sm font-medium text-brandPurple-deep">FAQ</button>
+        <button type="button" onclick="closeMobileMenu(); navigateTo('testimonials')" class="block w-full text-left py-1.5 text-sm font-medium text-brandPurple-deep">Testimonials</button>
+      </div>
+      <div class="border-t border-brandPurple-border pt-3 space-y-1.5">
+        <p class="text-xs font-bold uppercase tracking-wider text-brandPurple-muted">Programs &amp; Work</p>
+        <button type="button" onclick="closeMobileMenu(); navigateTo('our-services')" class="block w-full text-left py-1.5 text-sm font-medium text-brandPurple-deep">Our Services</button>
+        <button type="button" onclick="closeMobileMenu(); navigateTo('our-curriculum')" class="block w-full text-left py-1.5 text-sm font-medium text-brandPurple-deep">Our Curriculum</button>
+        <button type="button" onclick="closeMobileMenu(); navigateTo('our-programs')" class="block w-full text-left py-1.5 text-sm font-medium text-brandPurple-deep">Our Programs</button>
+      </div>
+      <div class="border-t border-brandPurple-border pt-3 space-y-1.5">
+        <p class="text-xs font-bold uppercase tracking-wider text-brandPurple-muted">Updates</p>
+        <button type="button" onclick="closeMobileMenu(); navigateTo('events')" class="block w-full text-left py-1.5 text-sm font-medium text-brandPurple-deep">Events</button>
+        <button type="button" onclick="closeMobileMenu(); navigateTo('blog')" class="block w-full text-left py-1.5 text-sm font-medium text-brandPurple-deep">Blog</button>
+      </div>
+      <div class="border-t border-brandPurple-border pt-3 space-y-1.5">
+        <p class="text-xs font-bold uppercase tracking-wider text-brandPurple-muted">Get Involved</p>
+        <button type="button" onclick="closeMobileMenu(); navigateTo('ways-to-contribute')" class="block w-full text-left py-1.5 text-sm font-medium text-brandPurple-deep">Ways To Contribute</button>
+        <button type="button" onclick="closeMobileMenu(); navigateTo('contact')" class="block w-full text-left py-1.5 text-sm font-medium text-brandPurple-deep">Contact</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== MAIN SPA ROUTED VIEWPORT ==================== -->
+  <main id="appMain">
+
+    <!-- =====================================================================
+         PAGE 1: HOME (CALM, UNCLUTTERED, GENEROUS WHITESPACE)
+         ===================================================================== -->
+    <div id="page-home" class="page-view active-page">
+      <!-- 1. ABOVE-THE-FOLD HERO -->
+      <section class="py-16 sm:py-24 lg:py-28 bg-gradient-to-b from-brandPurple-soft/65 to-white">
+        <div class="site-container">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+            <!-- Left Column -->
+            <div class="lg:col-span-6 space-y-7 text-center lg:text-left">
+              <p class="text-xs font-bold uppercase tracking-[0.2em] text-brandPurple">
+                Youth Are Key
+              </p>
+
+              <h1 class="font-display font-extrabold text-4xl sm:text-5xl lg:text-[3.35rem] text-brandPurple-deep leading-[1.1] tracking-tight">
+                Every young person deserves the <span class="gold-gradient-text">chance to rise.</span>
+              </h1>
+
+              <!-- Exact Original Wording -->
+              <p class="text-base sm:text-lg text-brandPurple-muted leading-relaxed prose-width mx-auto lg:mx-0">
+                For nearly 40 years, Unlocking Futures has empowered youth and families to transform struggle into strength, healing into hope, and possibility into reality. Whether you're seeking support or looking to make a difference, you belong at the table with us.
+              </p>
+
+              <!-- Two Clear CTAs -->
+              <div class="flex flex-wrap items-center justify-center lg:justify-start gap-4 pt-2">
+                <button type="button" onclick="navigateTo('our-services')" class="px-7 py-4 rounded-full bg-brandPurple hover:bg-brandPurple-dark text-white font-bold text-sm transition-colors">
+                  Explore Our Work
+                </button>
+                <button type="button" onclick="navigateTo('ways-to-contribute', 'donate')" class="px-7 py-4 rounded-full border-2 border-brandGold text-brandGold-dark hover:bg-brandGold-soft font-bold text-sm transition-colors">
+                  Donate
+                </button>
+              </div>
+            </div>
+
+            <!-- Right Column: Clean Framed Hero Media Card -->
+            <div class="lg:col-span-6">
+              <div class="rounded-3xl overflow-hidden bg-brandPurple-deep shadow-elevated border border-brandPurple-border aspect-[16/11] relative group">
+                <img
+                  src="https://static.wixstatic.com/media/11062b_6c8f3b0e24a14c72a82e95f3c2d8f8b1~mv2.jpg"
+                  onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=1100&q=80';"
+                  alt="Unlocking Futures Youth Workshop"
+                  class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                />
+                <div class="absolute inset-0 bg-gradient-to-t from-brandPurple-deep/75 via-transparent to-transparent flex items-end justify-between p-6 sm:p-8">
+                  <div class="text-white">
+                    <p class="font-display font-bold text-base sm:text-lg">Transforming Struggle Into Strength</p>
+                    <p class="text-xs sm:text-sm text-white/80">Watch our youth &amp; community story</p>
+                  </div>
+                  <button type="button" onclick="openModal('videoModal')" aria-label="Play Feature Video" class="w-14 h-14 rounded-full gold-gradient-bg text-white flex items-center justify-center shadow-lg hover:scale-105 transition-transform shrink-0">
+                    <svg class="w-5 h-5 ml-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Clean 3-Stat Horizontal Bar -->
+          <div class="mt-16 sm:mt-20 pt-10 border-t border-brandPurple-border grid grid-cols-1 sm:grid-cols-3 gap-8 text-center sm:text-left">
+            <div>
+              <p class="font-display font-extrabold text-3xl sm:text-4xl text-brandPurple">20% Rearrest</p>
+              <p class="text-sm text-brandPurple-muted mt-1">Compared to the 70%+ national average</p>
+            </div>
+            <div>
+              <p class="font-display font-extrabold text-3xl sm:text-4xl gold-gradient-text">77%</p>
+              <p class="text-sm text-brandPurple-muted mt-1">Graduation &amp; positive life outcomes</p>
+            </div>
+            <div>
+              <p class="font-display font-extrabold text-3xl sm:text-4xl text-brandPurple">12,000</p>
+              <p class="text-sm text-brandPurple-muted mt-1">Youth and families empowered over nearly 40 years</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. INTERACTIVE TABBED "OUR IMPACT" SECTION (REPLACES 9 DENSE CARDS WITH 1 CALM VIEW) -->
+      <section class="py-20 sm:py-28 bg-white">
+        <div class="site-container space-y-12">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+            <div class="space-y-2">
+              <p class="text-xs font-bold uppercase tracking-[0.2em] text-brandGold-dark">Our Impact</p>
+              <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-brandPurple-deep">How We Create Lasting Change</h2>
+            </div>
+
+            <!-- Calm Audience Toggle Pills -->
+            <div class="inline-flex flex-wrap gap-2 bg-brandPurple-soft p-1.5 rounded-full self-start" role="tablist" aria-label="Select Audience">
+              <button type="button" role="tab" aria-selected="true" id="tab-audience-youth" onclick="switchAudienceTab('youth')" class="audience-tab-btn px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold bg-brandPurple text-white transition-all">
+                Youth (14–24)
+              </button>
+              <button type="button" role="tab" aria-selected="false" id="tab-audience-parents" onclick="switchAudienceTab('parents')" class="audience-tab-btn px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold text-brandPurple-deep hover:text-brandPurple transition-all">
+                Parents
+              </button>
+              <button type="button" role="tab" aria-selected="false" id="tab-audience-pros" onclick="switchAudienceTab('pros')" class="audience-tab-btn px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold text-brandPurple-deep hover:text-brandPurple transition-all">
+                Youth Service Professionals
+              </button>
+            </div>
+          </div>
+
+          <!-- Spacious 3-Column Editorial Summary for Selected Audience -->
+          <div id="audienceImpactContent" class="grid grid-cols-1 md:grid-cols-3 gap-8 lg:gap-10 pt-2">
+            <!-- Populated cleanly via JS with exact original wording -->
+          </div>
+
+          <!-- Curriculum Quote Strip -->
+          <div class="rounded-3xl bg-brandPurple-soft/70 border border-brandPurple-border p-8 sm:p-12 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-8">
+            <div class="space-y-2 prose-width">
+              <p class="text-xs font-bold uppercase tracking-[0.2em] text-brandPurple">Populations We Serve</p>
+              <p class="font-display font-bold text-xl sm:text-2xl text-brandPurple-deep leading-snug">
+                “We customize our experiential evidence-based curriculum for a truly transformational outcome.”
+              </p>
+            </div>
+            <div class="flex flex-wrap gap-3 shrink-0">
+              <button type="button" onclick="navigateTo('our-curriculum')" class="px-6 py-3.5 rounded-full bg-brandPurple text-white font-bold text-sm hover:bg-brandPurple-dark transition-colors">
+                Our Curriculum
+              </button>
+              <button type="button" onclick="navigateTo('our-programs')" class="px-6 py-3.5 rounded-full bg-white border border-brandPurple-border text-brandPurple font-bold text-sm hover:border-brandPurple transition-colors">
+                Our Programs
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. SINGLE TESTIMONIAL SPOTLIGHT CAROUSEL -->
+      <section class="py-20 sm:py-28 bg-brandPurple-soft/55 border-y border-brandPurple-border">
+        <div class="site-container max-w-4xl text-center space-y-8">
+          <p class="text-xs font-bold uppercase tracking-[0.2em] text-brandPurple">Testimonials</p>
+
+          <div class="min-h-[160px] flex flex-col justify-center">
+            <blockquote id="spotlightQuote" class="font-display font-extrabold text-2xl sm:text-3xl lg:text-4xl text-brandPurple-deep leading-snug">
+              “Unlocking Futures has significantly reduced the number of youth returning to the juvenile justice system…”
+            </blockquote>
+            <div class="mt-6">
+              <p id="spotlightAuthor" class="font-display font-bold text-base text-brandPurple">Luther Garrison</p>
+              <p id="spotlightRole" class="text-sm text-brandPurple-muted">Juvenile Probation Officer</p>
+            </div>
+          </div>
+
+          <div class="flex items-center justify-center gap-4 pt-2">
+            <button type="button" onclick="prevTestimonial()" aria-label="Previous Testimonial" class="w-10 h-10 rounded-full bg-white border border-brandPurple-border text-brandPurple hover:border-brandPurple flex items-center justify-center">
+              &larr;
+            </button>
+            <div class="flex items-center gap-2">
+              <button type="button" onclick="setTestimonial(0)" id="t-dot-0" aria-label="Testimonial 1" class="w-2.5 h-2.5 rounded-full bg-brandPurple transition-all"></button>
+              <button type="button" onclick="setTestimonial(1)" id="t-dot-1" aria-label="Testimonial 2" class="w-2.5 h-2.5 rounded-full bg-brandPurple/25 transition-all"></button>
+              <button type="button" onclick="setTestimonial(2)" id="t-dot-2" aria-label="Testimonial 3" class="w-2.5 h-2.5 rounded-full bg-brandPurple/25 transition-all"></button>
+            </div>
+            <button type="button" onclick="nextTestimonial()" aria-label="Next Testimonial" class="w-10 h-10 rounded-full bg-white border border-brandPurple-border text-brandPurple hover:border-brandPurple flex items-center justify-center">
+              &rarr;
+            </button>
+            <button type="button" onclick="openTestimonialModal(currentTestimonialIdx)" class="ml-2 text-sm font-bold text-brandGold-dark hover:text-brandPurple underline underline-offset-4">
+              Read More &gt;
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. CLEAN PARTNERS & EXPANDABLE CORPORATE FUNDERS -->
+      <section class="py-20 sm:py-28 bg-white">
+        <div class="site-container space-y-16">
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+            <div class="space-y-4">
+              <p class="text-xs font-bold uppercase tracking-[0.2em] text-brandPurple">National Partners</p>
+              <h2 class="font-display font-extrabold text-2xl text-brandPurple-deep">SCHOOLS &amp; EDUCATORS</h2>
+              <p class="text-sm sm:text-base text-brandPurple-muted leading-relaxed">
+                COMMUNITY COLLEGES • FOUR YEAR COLLEGES • PUBLIC HIGH SCHOOLS • PUBLIC MIDDLE SCHOOLS • TEACHERS UNION • TECHINCAL SCHOOLS
+              </p>
+            </div>
+
+            <div class="space-y-4">
+              <p class="text-xs font-bold uppercase tracking-[0.2em] text-brandGold-dark">National Partners</p>
+              <h2 class="font-display font-extrabold text-2xl text-brandPurple-deep">COMMUNITY ORGANIZATIONS</h2>
+              <p class="text-sm sm:text-base text-brandPurple-muted leading-relaxed">
+                DOMESTIC VIOLENCE SHELTERS • FAMILY SHELTERS • FOSTER CARE AGENCIES • POLICE PRECINCTS • JUSTICE &amp; SOCIAL SERVICES • DEPARTMENT OF CORRECTIONS • NEIGHBORHOOD CENTERS • PROBATION DEPARTMENTS • TEMPORARY HOUSING
+              </p>
+            </div>
+          </div>
+
+          <div class="pt-10 border-t border-brandPurple-border flex flex-col md:flex-row md:items-center justify-between gap-4">
+            <h3 class="font-display font-bold text-lg text-brandPurple-deep">GLOBAL PARTNERS located in:</h3>
+            <p class="text-sm font-semibold tracking-wide text-brandPurple">
+              AUSTRALIA &nbsp;•&nbsp; COLUMBIA &nbsp;•&nbsp; COPENHAGEN &nbsp;•&nbsp; INDIA &nbsp;•&nbsp; MEXICO &nbsp;•&nbsp; PUERTO RICO &nbsp;•&nbsp; SWEDEN
+            </p>
+          </div>
+
+          <!-- Collapsible Corporate Funders -->
+          <div class="pt-10 border-t border-brandPurple-border space-y-6">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+              <div>
+                <h3 class="font-display font-bold text-lg text-brandPurple-deep">Some of our corporate funders</h3>
+                <p class="text-sm text-brandPurple-muted">42 foundations, corporations, and civic champions supporting youth and families.</p>
+              </div>
+              <button type="button" id="toggleFundersBtn" onclick="toggleHomeFunders()" class="px-5 py-2.5 rounded-full border border-brandPurple-border text-sm font-bold text-brandPurple hover:bg-brandPurple-soft transition-colors self-start sm:self-auto">
+                View All Corporate Funders
+              </button>
+            </div>
+
+            <div id="homeFundersPreview" class="flex flex-wrap gap-2.5">
+              <span class="px-4 py-2 rounded-full bg-brandPurple-soft text-xs font-semibold text-brandPurple-deep">Ford Foundation</span>
+              <span class="px-4 py-2 rounded-full bg-brandPurple-soft text-xs font-semibold text-brandPurple-deep">NY Community Trust</span>
+              <span class="px-4 py-2 rounded-full bg-brandPurple-soft text-xs font-semibold text-brandPurple-deep">Pinkerton Foundation</span>
+              <span class="px-4 py-2 rounded-full bg-brandPurple-soft text-xs font-semibold text-brandPurple-deep">Con Edison</span>
+              <span class="px-4 py-2 rounded-full bg-brandPurple-soft text-xs font-semibold text-brandPurple-deep">Prudential</span>
+              <span class="px-4 py-2 rounded-full bg-brandPurple-soft text-xs font-semibold text-brandPurple-deep">New York Women's Foundation</span>
+              <span class="px-4 py-2 rounded-full bg-brandPurple-soft text-xs font-semibold text-brandPurple-deep">Making a Difference Foundation</span>
+              <span class="px-4 py-2 rounded-full bg-brandPurple-soft text-xs font-semibold text-brandPurple-deep">Macy's Warriors Way</span>
+            </div>
+
+            <div id="homeFundersAll" class="hidden grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-3 pt-2"></div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- =====================================================================
+         PAGE 2: OUR STORY (WITH CLEAN ABOUT SUB-NAV)
+         ===================================================================== -->
+    <div id="page-our-story" class="page-view">
+      <section class="py-16 sm:py-24 bg-white">
+        <div class="site-container space-y-12">
+          <!-- Sub-Nav Pills -->
+          <div class="flex flex-wrap gap-2 border-b border-brandPurple-border pb-6">
+            <button type="button" onclick="navigateTo('our-story')" class="px-5 py-2 rounded-full text-xs font-bold bg-brandPurple text-white">Our Story</button>
+            <button type="button" onclick="navigateTo('faq')" class="px-5 py-2 rounded-full text-xs font-bold bg-brandPurple-soft text-brandPurple-deep hover:text-brandPurple">FAQ</button>
+            <button type="button" onclick="navigateTo('testimonials')" class="px-5 py-2 rounded-full text-xs font-bold bg-brandPurple-soft text-brandPurple-deep hover:text-brandPurple">Testimonials</button>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            <div class="lg:col-span-7 space-y-6">
+              <p class="text-xs font-bold uppercase tracking-[0.2em] text-brandPurple">Our Story</p>
+              <h1 class="font-display font-extrabold text-3xl sm:text-5xl text-brandPurple-deep leading-tight">
+                Empowering Youth and Families for Nearly 40 Years
+              </h1>
+              <p class="text-base sm:text-lg text-brandPurple-muted leading-relaxed prose-width">
+                For nearly 40 years, Unlocking Futures has empowered youth and families to transform struggle into strength, healing into hope, and possibility into reality. Whether you're seeking support or looking to make a difference, you belong at the table with us.
+              </p>
+            </div>
+            <div class="lg:col-span-5">
+              <img src="https://static.wixstatic.com/media/11062b_6c8f3b0e24a14c72a82e95f3c2d8f8b1~mv2.jpg" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=900&q=80';" alt="Unlocking Futures Youth Community" class="w-full h-72 object-cover rounded-3xl shadow-calm" />
+            </div>
+          </div>
+
+          <div class="pt-10 border-t border-brandPurple-border grid grid-cols-1 sm:grid-cols-3 gap-8">
+            <div>
+              <p class="font-display font-extrabold text-3xl text-brandPurple">20% Rearrest</p>
+              <p class="text-sm text-brandPurple-muted mt-1">Compared to the 70%+ national average</p>
+            </div>
+            <div>
+              <p class="font-display font-extrabold text-3xl gold-gradient-text">77%</p>
+              <p class="text-sm text-brandPurple-muted mt-1">Graduation &amp; positive outcomes</p>
+            </div>
+            <div>
+              <p class="font-display font-extrabold text-3xl text-brandPurple">12,000</p>
+              <p class="text-sm text-brandPurple-muted mt-1">Youth and families served</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- =====================================================================
+         PAGE 3: FAQ
+         ===================================================================== -->
+    <div id="page-faq" class="page-view">
+      <section class="py-16 sm:py-24 bg-white">
+        <div class="site-container space-y-12">
+          <div class="flex flex-wrap gap-2 border-b border-brandPurple-border pb-6">
+            <button type="button" onclick="navigateTo('our-story')" class="px-5 py-2 rounded-full text-xs font-bold bg-brandPurple-soft text-brandPurple-deep hover:text-brandPurple">Our Story</button>
+            <button type="button" onclick="navigateTo('faq')" class="px-5 py-2 rounded-full text-xs font-bold bg-brandPurple text-white">FAQ</button>
+            <button type="button" onclick="navigateTo('testimonials')" class="px-5 py-2 rounded-full text-xs font-bold bg-brandPurple-soft text-brandPurple-deep hover:text-brandPurple">Testimonials</button>
+          </div>
+
+          <div class="space-y-3 prose-width">
+            <p class="text-xs font-bold uppercase tracking-[0.2em] text-brandPurple">FAQ</p>
+            <h1 class="font-display font-extrabold text-3xl sm:text-5xl text-brandPurple-deep">Frequently Asked Questions</h1>
+          </div>
+
+          <div class="divide-y divide-brandPurple-border max-w-3xl">
+            <div class="py-6 space-y-2">
+              <h2 class="font-display font-bold text-lg text-brandPurple-deep">Who does Unlocking Futures work with?</h2>
+              <p class="text-base text-brandPurple-muted leading-relaxed">
+                With youth ages 14–24, we nurture self-awareness, confidence, and possibility, helping them discover and achieve goals they may have never thought possible. We also partner directly with parents and Youth Service Professionals.
+              </p>
+            </div>
+            <div class="py-6 space-y-2">
+              <h2 class="font-display font-bold text-lg text-brandPurple-deep">How are workshops and coaching delivered?</h2>
+              <p class="text-base text-brandPurple-muted leading-relaxed">
+                We create safe, engaging spaces through small group workshops, one-on-one coaching, weekend retreats, and hybrid sessions. Here, young people can explore new possibilities, break old patterns, and build the courage to take positive steps forward.
+              </p>
+            </div>
+            <div class="py-6 space-y-2">
+              <h2 class="font-display font-bold text-lg text-brandPurple-deep">What outcomes have been documented?</h2>
+              <p class="text-base text-brandPurple-muted leading-relaxed">
+                Independent evaluations show participants demonstrate measurable growth in self-worth, confidence, and resilience. Many report improved decision-making skills and a renewed sense of pride in contributing to their families, schools, and communities.
+              </p>
+            </div>
+            <div class="py-6 space-y-2">
+              <h2 class="font-display font-bold text-lg text-brandPurple-deep">How can we connect with Unlocking Futures?</h2>
+              <p class="text-base text-brandPurple-muted leading-relaxed">
+                Call <strong>646-639-0243</strong>, email <strong>info@nyunlockingfutures.org</strong>, or reach out via our <button type="button" onclick="navigateTo('contact')" class="text-brandPurple font-bold underline">Contact page</button>.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- =====================================================================
+         PAGE 4: TESTIMONIALS
+         ===================================================================== -->
+    <div id="page-testimonials" class="page-view">
+      <section class="py-16 sm:py-24 bg-white">
+        <div class="site-container space-y-12">
+          <div class="flex flex-wrap gap-2 border-b border-brandPurple-border pb-6">
+            <button type="button" onclick="navigateTo('our-story')" class="px-5 py-2 rounded-full text-xs font-bold bg-brandPurple-soft text-brandPurple-deep hover:text-brandPurple">Our Story</button>
+            <button type="button" onclick="navigateTo('faq')" class="px-5 py-2 rounded-full text-xs font-bold bg-brandPurple-soft text-brandPurple-deep hover:text-brandPurple">FAQ</button>
+            <button type="button" onclick="navigateTo('testimonials')" class="px-5 py-2 rounded-full text-xs font-bold bg-brandPurple text-white">Testimonials</button>
+          </div>
+
+          <div class="space-y-3 prose-width">
+            <p class="text-xs font-bold uppercase tracking-[0.2em] text-brandPurple">Testimonials</p>
+            <h1 class="font-display font-extrabold text-3xl sm:text-5xl text-brandPurple-deep">Endorsements &amp; Voices</h1>
+          </div>
+
+          <div class="divide-y divide-brandPurple-border max-w-4xl">
+            <article class="py-10 space-y-4">
+              <blockquote class="font-display font-bold text-2xl text-brandPurple-deep leading-relaxed">
+                “Unlocking Futures has significantly reduced the number of youth returning to the juvenile justice system…”
+              </blockquote>
+              <p class="text-sm font-semibold text-brandPurple">Luther Garrison — Juvenile Probation Officer</p>
+            </article>
+
+            <article class="py-10 space-y-4">
+              <blockquote class="font-display font-bold text-2xl text-brandPurple-deep leading-relaxed">
+                “The work that Unlocking Futures does is...nothing short of life saving.”
+              </blockquote>
+              <p class="text-sm font-semibold text-brandGold-dark">Hon. Sherri Eisenpress — Family Court Judge</p>
+            </article>
+
+            <article class="py-10 space-y-4">
+              <blockquote class="font-display font-bold text-2xl text-brandPurple-deep leading-relaxed">
+                “Unlocking Futures supports youth in gaining freedom from their narratives of gloom and impossibility. Youth break with their past narratives…”
+              </blockquote>
+              <p class="text-sm font-semibold text-brandPurple">Professor Willie Tolliver — School of Social Work, Hunter College</p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- =====================================================================
+         PAGE 5: OUR SERVICES
+         ===================================================================== -->
+    <div id="page-our-services" class="page-view">
+      <section class="py-16 sm:py-24 bg-white">
+        <div class="site-container space-y-12">
+          <div class="flex flex-wrap gap-2 border-b border-brandPurple-border pb-6">
+            <button type="button" onclick="navigateTo('our-services')" class="px-5 py-2 rounded-full text-xs font-bold bg-brandPurple text-white">Our Services</button>
+            <button type="button" onclick="navigateTo('our-curriculum')" class="px-5 py-2 rounded-full text-xs font-bold bg-brandPurple-soft text-brandPurple-deep hover:text-brandPurple">Our Curriculum</button>
+            <button type="button" onclick="navigateTo('our-programs')" class="px-5 py-2 rounded-full text-xs font-bold bg-brandPurple-soft text-brandPurple-deep hover:text-brandPurple">Our Programs</button>
+          </div>
+
+          <div class="space-y-3 prose-width">
+            <p class="text-xs font-bold uppercase tracking-[0.2em] text-brandPurple">Our Services</p>
+            <h1 class="font-display font-extrabold text-3xl sm:text-5xl text-brandPurple-deep">We Focus On Future Possibilities</h1>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+            <div class="space-y-3">
+              <h2 class="font-display font-bold text-xl text-brandPurple-deep">With Youth (14–24)</h2>
+              <p class="text-sm sm:text-base text-brandPurple-muted leading-relaxed">
+                We create safe, engaging spaces through small group workshops, one-on-one coaching, weekend retreats, and hybrid sessions. Here, young people can explore new possibilities, break old patterns, and build the courage to take positive steps forward.
+              </p>
+            </div>
+            <div class="space-y-3">
+              <h2 class="font-display font-bold text-xl text-brandPurple-deep">With Parents</h2>
+              <p class="text-sm sm:text-base text-brandPurple-muted leading-relaxed">
+                We offer supportive workshops and coaching that help parents reimagine their role, strengthen communication, and discover fresh approaches to guiding their children toward success.
+              </p>
+            </div>
+            <div class="space-y-3">
+              <h2 class="font-display font-bold text-xl text-brandPurple-deep">With Youth Service Professionals</h2>
+              <p class="text-sm sm:text-base text-brandPurple-muted leading-relaxed">
+                We provide tools, training, and reflective spaces that expand their skills, encourage new perspectives, and deepen their impact when working with young people navigating challenges.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- =====================================================================
+         PAGE 6: OUR CURRICULUM
+         ===================================================================== -->
+    <div id="page-our-curriculum" class="page-view">
+      <section class="py-16 sm:py-24 bg-white">
+        <div class="site-container space-y-12">
+          <div class="flex flex-wrap gap-2 border-b border-brandPurple-border pb-6">
+            <button type="button" onclick="navigateTo('our-services')" class="px-5 py-2 rounded-full text-xs font-bold bg-brandPurple-soft text-brandPurple-deep hover:text-brandPurple">Our Services</button>
+            <button type="button" onclick="navigateTo('our-curriculum')" class="px-5 py-2 rounded-full text-xs font-bold bg-brandPurple text-white">Our Curriculum</button>
+            <button type="button" onclick="navigateTo('our-programs')" class="px-5 py-2 rounded-full text-xs font-bold bg-brandPurple-soft text-brandPurple-deep hover:text-brandPurple">Our Programs</button>
+          </div>
+
+          <div class="space-y-3 prose-width">
+            <p class="text-xs font-bold uppercase tracking-[0.2em] text-brandPurple">Our Curriculum</p>
+            <h1 class="font-display font-extrabold text-3xl sm:text-5xl text-brandPurple-deep">Curriculum For Possibilities</h1>
+            <p class="text-lg text-brandPurple-muted">
+              “We customize our experiential evidence-based curriculum for a truly transformational outcome.”
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-10 pt-2">
+            <div class="space-y-3">
+              <p class="text-xs font-bold uppercase tracking-wider text-brandPurple">01</p>
+              <h2 class="font-display font-bold text-xl text-brandPurple-deep">The Player vs. The Opponent</h2>
+              <p class="text-sm sm:text-base text-brandPurple-muted leading-relaxed">
+                Helping young people separate their innate potential from past narratives of limitation, self-doubt, and external obstacles.
+              </p>
+            </div>
+            <div class="space-y-3">
+              <p class="text-xs font-bold uppercase tracking-wider text-brandGold-dark">02</p>
+              <h2 class="font-display font-bold text-xl text-brandPurple-deep">Conditions of Winning</h2>
+              <p class="text-sm sm:text-base text-brandPurple-muted leading-relaxed">
+                Establishing supportive peer networks, accountable commitments, and daily practices that turn possibility into reality.
+              </p>
+            </div>
+            <div class="space-y-3">
+              <p class="text-xs font-bold uppercase tracking-wider text-brandPurple">03</p>
+              <h2 class="font-display font-bold text-xl text-brandPurple-deep">“Try-On” Role Play</h2>
+              <p class="text-sm sm:text-base text-brandPurple-muted leading-relaxed">
+                Experiential practice in safe group settings so participants build the confidence and courage to take positive steps forward.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- =====================================================================
+         PAGE 7: OUR PROGRAMS
+         ===================================================================== -->
+    <div id="page-our-programs" class="page-view">
+      <section class="py-16 sm:py-24 bg-white">
+        <div class="site-container space-y-12">
+          <div class="flex flex-wrap gap-2 border-b border-brandPurple-border pb-6">
+            <button type="button" onclick="navigateTo('our-services')" class="px-5 py-2 rounded-full text-xs font-bold bg-brandPurple-soft text-brandPurple-deep hover:text-brandPurple">Our Services</button>
+            <button type="button" onclick="navigateTo('our-curriculum')" class="px-5 py-2 rounded-full text-xs font-bold bg-brandPurple-soft text-brandPurple-deep hover:text-brandPurple">Our Curriculum</button>
+            <button type="button" onclick="navigateTo('our-programs')" class="px-5 py-2 rounded-full text-xs font-bold bg-brandPurple text-white">Our Programs</button>
+          </div>
+
+          <div class="space-y-3 prose-width">
+            <p class="text-xs font-bold uppercase tracking-[0.2em] text-brandPurple">Our Programs</p>
+            <h1 class="font-display font-extrabold text-3xl sm:text-5xl text-brandPurple-deep">Programs for Youth, Parents &amp; Educators</h1>
+          </div>
+
+          <div class="divide-y divide-brandPurple-border max-w-4xl">
+            <div class="py-7 flex flex-col sm:flex-row sm:items-baseline justify-between gap-2">
+              <h2 class="font-display font-bold text-xl text-brandPurple-deep">It’s About Us Too</h2>
+              <p class="text-sm text-brandPurple-muted sm:max-w-lg">Supports parents and youth together to strengthen communication and create brighter futures.</p>
+            </div>
+            <div class="py-7 flex flex-col sm:flex-row sm:items-baseline justify-between gap-2">
+              <h2 class="font-display font-bold text-xl text-brandPurple-deep">Step-Up Young Males</h2>
+              <p class="text-sm text-brandPurple-muted sm:max-w-lg">Nurtures self-awareness, confidence, and positive leadership among young men.</p>
+            </div>
+            <div class="py-7 flex flex-col sm:flex-row sm:items-baseline justify-between gap-2">
+              <h2 class="font-display font-bold text-xl text-brandPurple-deep">Sweet Teens</h2>
+              <p class="text-sm text-brandPurple-muted sm:max-w-lg">Safe, engaging small group workshops empowering young women to cultivate self-worth and resilience.</p>
+            </div>
+            <div class="py-7 flex flex-col sm:flex-row sm:items-baseline justify-between gap-2">
+              <h2 class="font-display font-bold text-xl text-brandPurple-deep">Step-Up Emerging Adults</h2>
+              <p class="text-sm text-brandPurple-muted sm:max-w-lg">Weekend retreats, coaching, and hybrid sessions guiding emerging adults ages 18–24.</p>
+            </div>
+            <div class="py-7 flex flex-col sm:flex-row sm:items-baseline justify-between gap-2">
+              <h2 class="font-display font-bold text-xl text-brandPurple-deep">LEAP! College Retention</h2>
+              <p class="text-sm text-brandPurple-muted sm:max-w-lg">Partnering with Community Colleges and Four Year Colleges to support student persistence and graduation.</p>
+            </div>
+            <div class="py-7 flex flex-col sm:flex-row sm:items-baseline justify-between gap-2">
+              <h2 class="font-display font-bold text-xl text-brandPurple-deep">Youth Service Professional Training</h2>
+              <p class="text-sm text-brandPurple-muted sm:max-w-lg">Tools, training, and reflective spaces that deepen impact for educators and youth practitioners.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- =====================================================================
+         PAGE 8: EVENTS
+         ===================================================================== -->
+    <div id="page-events" class="page-view">
+      <section class="py-16 sm:py-24 bg-white">
+        <div class="site-container space-y-12">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 border-b border-brandPurple-border pb-8">
+            <div class="space-y-3 prose-width">
+              <p class="text-xs font-bold uppercase tracking-[0.2em] text-brandPurple">Events</p>
+              <h1 class="font-display font-extrabold text-3xl sm:text-5xl text-brandPurple-deep">Upcoming Events</h1>
+              <p class="text-base text-brandPurple-muted">Join upcoming workshops, retreats, and community gatherings for new and existing members.</p>
+            </div>
+            <div class="flex flex-wrap gap-2">
+              <button type="button" onclick="filterEvents('all')" id="ev-filter-all" class="ev-filter-btn px-4 py-2 rounded-full text-xs font-bold bg-brandPurple text-white">All</button>
+              <button type="button" onclick="filterEvents('youth')" id="ev-filter-youth" class="ev-filter-btn px-4 py-2 rounded-full text-xs font-bold bg-brandPurple-soft text-brandPurple-deep">Youth</button>
+              <button type="button" onclick="filterEvents('parents')" id="ev-filter-parents" class="ev-filter-btn px-4 py-2 rounded-full text-xs font-bold bg-brandPurple-soft text-brandPurple-deep">Parents</button>
+              <button type="button" onclick="filterEvents('pros')" id="ev-filter-pros" class="ev-filter-btn px-4 py-2 rounded-full text-xs font-bold bg-brandPurple-soft text-brandPurple-deep">Professionals</button>
+            </div>
+          </div>
+
+          <div id="eventsListContainer" class="divide-y divide-brandPurple-border"></div>
+        </div>
+      </section>
+    </div>
+
+    <!-- =====================================================================
+         PAGE 9: BLOG (DEDICATED SECTION)
+         ===================================================================== -->
+    <div id="page-blog" class="page-view">
+      <section class="py-16 sm:py-24 bg-white">
+        <div class="site-container space-y-12">
+          <div class="space-y-6 border-b border-brandPurple-border pb-8">
+            <div class="space-y-3 prose-width">
+              <p class="text-xs font-bold uppercase tracking-[0.2em] text-brandPurple">Blog</p>
+              <h1 class="font-display font-extrabold text-3xl sm:text-5xl text-brandPurple-deep">Stories, Initiatives &amp; Milestones</h1>
+              <p class="text-base text-brandPurple-muted">
+                Current and former student success stories, new initiatives, event recaps, and Unlocking Futures’ milestones and accomplishments.
+              </p>
+            </div>
+
+            <div class="flex flex-wrap gap-2">
+              <button type="button" onclick="filterBlog('all')" id="blog-cat-all" class="blog-cat-btn px-4 py-2 rounded-full text-xs font-bold bg-brandPurple text-white">All Posts</button>
+              <button type="button" onclick="filterBlog('Student Success Stories')" id="blog-cat-stories" class="blog-cat-btn px-4 py-2 rounded-full text-xs font-bold bg-brandPurple-soft text-brandPurple-deep">Student Success Stories</button>
+              <button type="button" onclick="filterBlog('New Initiatives')" id="blog-cat-initiatives" class="blog-cat-btn px-4 py-2 rounded-full text-xs font-bold bg-brandPurple-soft text-brandPurple-deep">New Initiatives</button>
+              <button type="button" onclick="filterBlog('Event Recaps')" id="blog-cat-recaps" class="blog-cat-btn px-4 py-2 rounded-full text-xs font-bold bg-brandPurple-soft text-brandPurple-deep">Event Recaps</button>
+              <button type="button" onclick="filterBlog('Milestones & Accomplishments')" id="blog-cat-milestones" class="blog-cat-btn px-4 py-2 rounded-full text-xs font-bold bg-brandPurple-soft text-brandPurple-deep">Milestones &amp; Accomplishments</button>
+            </div>
+          </div>
+
+          <div id="blogPostsGrid" class="grid grid-cols-1 md:grid-cols-2 gap-10"></div>
+        </div>
+      </section>
+    </div>
+
+    <!-- =====================================================================
+         PAGE 10: WAYS TO CONTRIBUTE (DONATE & VOLUNTEER)
+         ===================================================================== -->
+    <div id="page-ways-to-contribute" class="page-view">
+      <section class="py-16 sm:py-24 bg-white">
+        <div class="site-container space-y-14">
+          <div class="space-y-3 prose-width">
+            <p class="text-xs font-bold uppercase tracking-[0.2em] text-brandPurple">Ways To Contribute</p>
+            <h1 class="font-display font-extrabold text-3xl sm:text-5xl text-brandPurple-deep">You Belong at the Table With Us</h1>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+            <!-- Donate -->
+            <div id="contrib-donate" class="rounded-3xl bg-brandGold-soft/75 p-8 sm:p-10 border border-brandGold-border space-y-6">
+              <h2 class="font-display font-extrabold text-2xl text-brandPurple-deep">Donate</h2>
+              <p class="text-sm text-brandPurple-muted">Your contribution supports youth workshops, coaching, and family programs.</p>
+              <div class="grid grid-cols-4 gap-2.5">
+                <button type="button" onclick="selectPageDonateAmt(50)" class="p-amt-btn py-2.5 rounded-full bg-white border border-brandGold-border font-bold text-sm text-brandPurple-deep">$50</button>
+                <button type="button" onclick="selectPageDonateAmt(100)" class="p-amt-btn py-2.5 rounded-full bg-brandPurple text-white font-bold text-sm">$100</button>
+                <button type="button" onclick="selectPageDonateAmt(250)" class="p-amt-btn py-2.5 rounded-full bg-white border border-brandGold-border font-bold text-sm text-brandPurple-deep">$250</button>
+                <button type="button" onclick="selectPageDonateAmt(500)" class="p-amt-btn py-2.5 rounded-full bg-white border border-brandGold-border font-bold text-sm text-brandPurple-deep">$500</button>
+              </div>
+              <form onsubmit="handleSimpleModalSubmit(event, 'pageDonateSuccess')" class="space-y-4">
+                <input type="number" id="pageDonateInput" value="100" min="5" required class="w-full px-4 py-3 rounded-2xl bg-white border border-brandGold-border font-bold text-brandPurple-deep" />
+                <input type="text" required placeholder="Full Name" class="w-full px-4 py-3 rounded-2xl bg-white border border-brandGold-border text-sm" />
+                <input type="email" required placeholder="Email Address" class="w-full px-4 py-3 rounded-2xl bg-white border border-brandGold-border text-sm" />
+                <button type="submit" class="w-full py-3.5 rounded-full gold-gradient-bg text-white font-bold text-sm">Donate</button>
+              </form>
+              <p id="pageDonateSuccess" class="hidden text-sm font-bold text-brandPurple">Thank you for your support!</p>
+            </div>
+
+            <!-- Volunteer -->
+            <div id="contrib-volunteer" class="rounded-3xl bg-brandPurple-soft/65 p-8 sm:p-10 border border-brandPurple-border space-y-6">
+              <h2 class="font-display font-extrabold text-2xl text-brandPurple-deep">Volunteer</h2>
+              <p class="text-sm text-brandPurple-muted">Share your time and mentorship with youth and families in New York City.</p>
+              <form onsubmit="handleSimpleModalSubmit(event, 'pageVolunteerSuccess')" class="space-y-4">
+                <input type="text" required placeholder="Full Name" class="w-full px-4 py-3 rounded-2xl bg-white border border-brandPurple-border text-sm" />
+                <input type="email" required placeholder="Email Address" class="w-full px-4 py-3 rounded-2xl bg-white border border-brandPurple-border text-sm" />
+                <textarea rows="4" placeholder="How would you like to volunteer?" class="w-full px-4 py-3 rounded-2xl bg-white border border-brandPurple-border text-sm"></textarea>
+                <button type="submit" class="w-full py-3.5 rounded-full bg-brandPurple text-white font-bold text-sm hover:bg-brandPurple-dark">Volunteer</button>
+              </form>
+              <p id="pageVolunteerSuccess" class="hidden text-sm font-bold text-brandPurple">Thanks for reaching out! Our team will connect with you soon.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- =====================================================================
+         PAGE 11: CONTACT (CLEAN TWO-COLUMN LAYOUT)
+         ===================================================================== -->
+    <div id="page-contact" class="page-view">
+      <section class="py-16 sm:py-24 bg-white">
+        <div class="site-container">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
+            <div class="lg:col-span-5 space-y-6">
+              <p class="text-xs font-bold uppercase tracking-[0.2em] text-brandPurple">Contact</p>
+              <h1 class="font-display font-extrabold text-3xl sm:text-4xl text-brandPurple-deep">Want to work with us?</h1>
+              <div class="space-y-4 text-sm sm:text-base text-brandPurple-muted pt-2">
+                <p><strong class="text-brandPurple-deep block">Phone</strong> <a href="tel:6466390243" class="hover:text-brandPurple">646-639-0243</a></p>
+                <p><strong class="text-brandPurple-deep block">Email</strong> <a href="mailto:info@nyunlockingfutures.org" class="hover:text-brandPurple">info@nyunlockingfutures.org</a></p>
+                <p><strong class="text-brandPurple-deep block">Address</strong> 485 Madison Ave, New York NY 10022, Suite 708, 7th Floor</p>
+              </div>
+            </div>
+
+            <div class="lg:col-span-7">
+              <form onsubmit="handleContactSubmit(event)" class="space-y-5">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                  <div>
+                    <label for="cFirstName" class="block text-xs font-bold uppercase tracking-wider text-brandPurple-deep mb-2">First Name *</label>
+                    <input type="text" id="cFirstName" required placeholder="First Name" class="w-full px-4 py-3.5 rounded-2xl bg-brandPurple-soft/50 border border-brandPurple-border text-sm focus:outline-none focus:border-brandPurple" />
+                  </div>
+                  <div>
+                    <label for="cLastName" class="block text-xs font-bold uppercase tracking-wider text-brandPurple-deep mb-2">Last Name *</label>
+                    <input type="text" id="cLastName" required placeholder="Last Name" class="w-full px-4 py-3.5 rounded-2xl bg-brandPurple-soft/50 border border-brandPurple-border text-sm focus:outline-none focus:border-brandPurple" />
+                  </div>
+                </div>
+                <div>
+                  <label for="cEmail" class="block text-xs font-bold uppercase tracking-wider text-brandPurple-deep mb-2">Email *</label>
+                  <input type="email" id="cEmail" required placeholder="Email" class="w-full px-4 py-3.5 rounded-2xl bg-brandPurple-soft/50 border border-brandPurple-border text-sm focus:outline-none focus:border-brandPurple" />
+                </div>
+                <div>
+                  <label for="cMessage" class="block text-xs font-bold uppercase tracking-wider text-brandPurple-deep mb-2">Message *</label>
+                  <textarea id="cMessage" rows="4" required placeholder="Message" class="w-full px-4 py-3.5 rounded-2xl bg-brandPurple-soft/50 border border-brandPurple-border text-sm focus:outline-none focus:border-brandPurple"></textarea>
+                </div>
+                <div class="flex items-center gap-4">
+                  <button type="submit" class="px-8 py-3.5 rounded-full bg-brandPurple hover:bg-brandPurple-dark text-white font-bold text-sm transition-colors">
+                    Send
+                  </button>
+                  <p id="contactConfirmation" class="hidden text-sm font-bold text-brandPurple">Thanks for reaching out!</p>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+  </main>
+
+  <!-- ==================== CLEAN FOOTER ==================== -->
+  <footer class="bg-brandPurple-deep text-white py-16 border-t border-white/10">
+    <div class="site-container space-y-12">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+        <!-- Logo & Social -->
+        <div class="space-y-4">
+          <div class="inline-block bg-white rounded-2xl px-4 py-2">
+            <svg class="h-12 w-auto" viewBox="0 0 365 135" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Unlocking Futures Youth Are Key Logo">
+              <defs>
+                <linearGradient id="ufFooterGoldTextGrad" x1="115" y1="62" x2="352" y2="105" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#C99126"/>
+                  <stop offset="50%" stop-color="#B8801C"/>
+                  <stop offset="100%" stop-color="#9E6810"/>
+                </linearGradient>
+                <radialGradient id="ufFooterPurpleShadow" cx="50%" cy="50%" r="50%">
+                  <stop offset="0%" stop-color="#622B8E" stop-opacity="0.72"/>
+                  <stop offset="70%" stop-color="#622B8E" stop-opacity="0.25"/>
+                  <stop offset="100%" stop-color="#622B8E" stop-opacity="0"/>
+                </radialGradient>
+              </defs>
+              <path d="M51 96.5C30.8 89.2 17 70.1 17 48.2C17 20.4 39.8 2 67.2 2C86.4 2 103.2 12.6 111.5 28.4" stroke="#622B8E" stroke-width="4.2" stroke-linecap="round"/>
+              <ellipse cx="75" cy="119" rx="26" ry="3.8" fill="url(#ufFooterPurpleShadow)"/>
+              <circle cx="71.5" cy="36.5" r="9.2" fill="#622B8E"/>
+              <path d="M63.5 46.5C57.5 49.5 49.5 52.8 42.2 53.5C39.8 53.7 37.5 51.8 36.6 50.4C35.8 49.2 34.4 50.1 35.1 51.5C35.8 52.8 36.9 54.1 36.9 54.1C36.9 54.1 34.6 53.4 33.6 53.6C32.4 53.9 32.6 55.3 33.9 55.6C35.2 55.9 37.2 56.2 37.2 56.2C37.2 56.2 35.4 57.1 35.2 58.1C35.0 59.1 36.3 59.5 37.4 58.7C38.6 57.9 40.3 57.1 42.6 57.1C48.8 57.1 56.2 55.2 61.5 53.8C60.6 62.5 59.5 72.5 60.5 82.8C61.2 90.2 63.4 98.5 64.6 105.8C65.1 108.8 66.8 110.2 67.6 107.6C69.2 102.2 70.6 92.5 71.8 84.5C74.8 92.2 79.4 100.8 84.5 107.8C86.1 110.0 87.8 108.6 87.3 105.9C85.6 96.8 81.8 86.2 79.6 76.8C78.1 70.2 77.6 62.2 78.2 55.5C87.8 53.8 98.6 49.5 106.8 43.2C108.8 41.7 111.5 41.8 113.4 41.4C114.8 41.1 115.2 39.6 113.8 39.4C112.4 39.2 110.5 39.5 110.5 39.5C110.5 39.5 113.2 37.6 114.2 36.6C115.1 35.6 114.1 34.4 112.9 35.2C111.6 36.1 109.6 37.6 109.6 37.6C109.6 37.6 111.4 34.8 111.8 33.5C112.2 32.2 110.8 31.6 109.9 32.8C109.0 34.0 107.6 36.2 107.6 36.2C107.6 36.2 107.9 33.4 107.6 32.2C107.3 31.0 105.8 31.2 105.6 32.5C105.4 34.0 105.1 36.6 103.5 38.2C96.2 44.5 85.4 47.4 75.5 47.4C71.2 47.4 66.8 46.8 63.5 46.5Z" fill="#622B8E"/>
+              <text x="150" y="54" fill="#622B8E" font-family="'Plus Jakarta Sans', 'Inter', sans-serif" font-weight="500" font-size="37" letter-spacing="-0.5">Unlocking</text>
+              <text x="114" y="100" fill="url(#ufFooterGoldTextGrad)" font-family="'Plus Jakarta Sans', 'Inter', sans-serif" font-weight="800" font-size="54" letter-spacing="-1">Futures</text>
+              <text x="228" y="121" fill="#622B8E" font-family="'Plus Jakarta Sans', 'Inter', sans-serif" font-weight="800" font-size="14.5" letter-spacing="0.8">Youth Are Key</text>
+            </svg>
+          </div>
+          <p class="text-sm text-white/75">Check us out on social media!</p>
+          <div class="flex items-center gap-3 text-xs font-semibold text-brandGold-light">
+            <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer" class="hover:text-white">Instagram</a>
+            <span>•</span>
+            <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer" class="hover:text-white">Facebook</a>
+            <span>•</span>
+            <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer" class="hover:text-white">LinkedIn</a>
+            <span>•</span>
+            <a href="https://www.youtube.com" target="_blank" rel="noopener noreferrer" class="hover:text-white">YouTube</a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="space-y-3">
+          <h4 class="text-xs font-bold uppercase tracking-wider text-brandGold-light">Pages</h4>
+          <div class="grid grid-cols-2 gap-2 text-sm text-white/80">
+            <button type="button" onclick="navigateTo('home')" class="text-left hover:text-white">Home</button>
+            <button type="button" onclick="navigateTo('our-story')" class="text-left hover:text-white">Our Story</button>
+            <button type="button" onclick="navigateTo('faq')" class="text-left hover:text-white">FAQ</button>
+            <button type="button" onclick="navigateTo('testimonials')" class="text-left hover:text-white">Testimonials</button>
+            <button type="button" onclick="navigateTo('our-services')" class="text-left hover:text-white">Our Services</button>
+            <button type="button" onclick="navigateTo('our-curriculum')" class="text-left hover:text-white">Our Curriculum</button>
+            <button type="button" onclick="navigateTo('our-programs')" class="text-left hover:text-white">Our Programs</button>
+            <button type="button" onclick="navigateTo('events')" class="text-left hover:text-white">Events</button>
+            <button type="button" onclick="navigateTo('blog')" class="text-left hover:text-white">Blog</button>
+            <button type="button" onclick="navigateTo('ways-to-contribute')" class="text-left hover:text-white">Ways To Contribute</button>
+            <button type="button" onclick="navigateTo('contact')" class="text-left hover:text-white">Contact</button>
+          </div>
+        </div>
+
+        <!-- Contact -->
+        <div class="space-y-3 text-sm text-white/80">
+          <h4 class="text-xs font-bold uppercase tracking-wider text-brandGold-light">Contact</h4>
+          <p>485 Madison Ave, New York NY 10022, Suite 708, 7th Floor</p>
+          <p><a href="tel:6466390243" class="hover:text-white">646-639-0243</a></p>
+          <p><a href="mailto:info@nyunlockingfutures.org" class="hover:text-white">info@nyunlockingfutures.org</a></p>
+        </div>
+      </div>
+
+      <div class="pt-8 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-white/60">
+        <p>©2026 by Unlocking Futures, Inc.</p>
+        <div class="flex items-center gap-6">
+          <button type="button" onclick="openModal('privacyModal')" class="hover:text-white">Privacy Policy</button>
+          <button type="button" onclick="openModal('loginModal')" class="hover:text-white">Log In</button>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== MODALS ==================== -->
+  <div id="modalBackdrop" onclick="closeAllModals()" class="fixed inset-0 bg-brandPurple-deep/70 backdrop-blur-sm z-50 hidden opacity-0 transition-opacity duration-200"></div>
+
+  <!-- Feature Video Modal -->
+  <div id="videoModal" role="dialog" aria-modal="true" class="app-modal fixed inset-0 z-50 hidden flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-2xl w-full p-6 sm:p-8 shadow-elevated relative">
+      <button type="button" onclick="closeAllModals()" aria-label="Close modal" class="absolute top-5 right-5 w-9 h-9 rounded-full bg-brandPurple-soft text-brandPurple flex items-center justify-center">&times;</button>
+      <h3 class="font-display font-extrabold text-xl text-brandPurple-deep">Transforming Struggle Into Strength</h3>
+      <div class="mt-4 rounded-2xl overflow-hidden bg-brandPurple-deep aspect-video">
+        <video controls playsinline poster="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=1000&q=80" class="w-full h-full object-cover">
+          <source src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyrides.mp4" type="video/mp4" />
+        </video>
+      </div>
+    </div>
+  </div>
+
+  <!-- Blog Full Article Reader Modal -->
+  <div id="blogArticleModal" role="dialog" aria-modal="true" class="app-modal fixed inset-0 z-50 hidden flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-2xl w-full p-6 sm:p-10 shadow-elevated relative max-h-[88vh] overflow-y-auto">
+      <button type="button" onclick="closeAllModals()" aria-label="Close modal" class="absolute top-5 right-5 w-9 h-9 rounded-full bg-brandPurple-soft text-brandPurple flex items-center justify-center">&times;</button>
+      <span id="blogModalCat" class="text-xs font-bold uppercase tracking-wider text-brandPurple">Category</span>
+      <h3 id="blogModalTitle" class="font-display font-extrabold text-2xl sm:text-3xl text-brandPurple-deep mt-2">Article Title</h3>
+      <p id="blogModalMeta" class="mt-1 text-xs text-brandGold-dark font-semibold">Date</p>
+      <img id="blogModalImg" src="" alt="" class="mt-5 w-full h-56 object-cover rounded-2xl" />
+      <div id="blogModalBody" class="mt-6 space-y-4 text-base text-brandPurple-muted leading-relaxed"></div>
+    </div>
+  </div>
+
+  <!-- Event RSVP Modal -->
+  <div id="eventRsvpModal" role="dialog" aria-modal="true" class="app-modal fixed inset-0 z-50 hidden flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-md w-full p-6 sm:p-8 shadow-elevated relative">
+      <button type="button" onclick="closeAllModals()" aria-label="Close modal" class="absolute top-5 right-5 w-9 h-9 rounded-full bg-brandPurple-soft text-brandPurple flex items-center justify-center">&times;</button>
+      <p class="text-xs font-bold uppercase tracking-wider text-brandGold-dark">Event RSVP</p>
+      <h3 id="rsvpEventTitle" class="font-display font-extrabold text-xl text-brandPurple-deep mt-1">Event Title</h3>
+      <p id="rsvpEventDate" class="text-xs text-brandPurple mt-1"></p>
+      <form onsubmit="handleSimpleModalSubmit(event, 'rsvpConfirmMsg')" class="mt-5 space-y-3.5">
+        <input type="text" required placeholder="Full Name" class="w-full px-4 py-3 rounded-2xl bg-brandPurple-soft/60 border border-brandPurple-border text-sm" />
+        <input type="email" required placeholder="Email Address" class="w-full px-4 py-3 rounded-2xl bg-brandPurple-soft/60 border border-brandPurple-border text-sm" />
+        <button type="submit" class="w-full py-3.5 rounded-full gold-gradient-bg text-white font-bold text-sm">Confirm Registration</button>
+      </form>
+      <p id="rsvpConfirmMsg" class="hidden mt-3 text-xs font-bold text-brandPurple text-center">You’re registered! Details sent to your email.</p>
+    </div>
+  </div>
+
+  <!-- Testimonial Modal -->
+  <div id="testimonialModal" role="dialog" aria-modal="true" class="app-modal fixed inset-0 z-50 hidden flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-xl w-full p-6 sm:p-8 shadow-elevated relative">
+      <button type="button" onclick="closeAllModals()" aria-label="Close modal" class="absolute top-5 right-5 w-9 h-9 rounded-full bg-brandPurple-soft text-brandPurple flex items-center justify-center">&times;</button>
+      <p id="testimonialModalRole" class="text-xs font-bold uppercase tracking-wider text-brandPurple">Testimonial</p>
+      <h3 id="testimonialModalName" class="font-display font-extrabold text-2xl text-brandPurple-deep mt-1">Name</h3>
+      <p id="testimonialModalQuote" class="mt-4 text-base text-brandPurple-muted leading-relaxed"></p>
+    </div>
+  </div>
+
+  <!-- Log In Modal -->
+  <div id="loginModal" role="dialog" aria-modal="true" class="app-modal fixed inset-0 z-50 hidden flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-md w-full p-6 sm:p-8 shadow-elevated relative">
+      <button type="button" onclick="closeAllModals()" aria-label="Close modal" class="absolute top-5 right-5 w-9 h-9 rounded-full bg-brandPurple-soft text-brandPurple flex items-center justify-center">&times;</button>
+      <h3 class="font-display font-extrabold text-2xl text-brandPurple-deep">Log In</h3>
+      <form onsubmit="handleSimpleModalSubmit(event, 'loginNotice')" class="mt-5 space-y-3.5">
+        <input type="email" required placeholder="Email Address" class="w-full px-4 py-3 rounded-2xl bg-brandPurple-soft/60 border border-brandPurple-border text-sm" />
+        <input type="password" required placeholder="Password" class="w-full px-4 py-3 rounded-2xl bg-brandPurple-soft/60 border border-brandPurple-border text-sm" />
+        <button type="submit" class="w-full py-3.5 rounded-full bg-brandPurple text-white font-bold text-sm">Log In</button>
+      </form>
+      <p id="loginNotice" class="hidden mt-3 text-xs font-semibold text-brandGold-dark text-center">Contact info@nyunlockingfutures.org for portal access.</p>
+    </div>
+  </div>
+
+  <!-- Privacy Policy Modal -->
+  <div id="privacyModal" role="dialog" aria-modal="true" class="app-modal fixed inset-0 z-50 hidden flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-xl w-full p-6 sm:p-8 shadow-elevated relative">
+      <button type="button" onclick="closeAllModals()" aria-label="Close modal" class="absolute top-5 right-5 w-9 h-9 rounded-full bg-brandPurple-soft text-brandPurple flex items-center justify-center">&times;</button>
+      <h3 class="font-display font-extrabold text-2xl text-brandPurple-deep">Privacy Policy</h3>
+      <p class="mt-3 text-sm text-brandPurple-muted leading-relaxed">
+        Unlocking Futures, Inc. respects the privacy and confidentiality of every young person, family member, partner, and donor. Contact info@nyunlockingfutures.org or 485 Madison Ave, New York NY 10022, Suite 708, 7th Floor.
+      </p>
+    </div>
+  </div>
+
+  <!-- ==================== JAVASCRIPT ==================== -->
+  <script>
+    // 1. Auto-Hiding Navigation Bar on Scroll Down
+    let lastScrollY = window.scrollY;
+    const mainHeader = document.getElementById('mainHeader');
+
+    window.addEventListener('scroll', () => {
+      const currentScrollY = window.scrollY;
+      if (currentScrollY > 90 && currentScrollY > lastScrollY) {
+        mainHeader.classList.add('nav-hidden');
+      } else if (currentScrollY < lastScrollY || currentScrollY <= 90) {
+        mainHeader.classList.remove('nav-hidden');
+      }
+      lastScrollY = currentScrollY;
+    }, { passive: true });
+
+    // 2. SPA Page Router & Active Nav Group Highlighting
+    const pageToGroup = {
+      'home': 'home',
+      'our-story': 'about',
+      'faq': 'about',
+      'testimonials': 'about',
+      'our-services': 'work',
+      'our-curriculum': 'work',
+      'our-programs': 'work',
+      'events': 'updates',
+      'blog': 'updates',
+      'ways-to-contribute': 'involved',
+      'contact': 'involved'
+    };
+
+    function navigateTo(pageId, subSection = null) {
+      const targetPage = pageToGroup[pageId] ? pageId : 'home';
+      document.querySelectorAll('.page-view').forEach((v) => v.classList.remove('active-page'));
+      const activeEl = document.getElementById(`page-${targetPage}`);
+      if (activeEl) activeEl.classList.add('active-page');
+
+      const activeGroup = pageToGroup[targetPage];
+      document.querySelectorAll('.nav-group-btn').forEach((btn) => {
+        btn.classList.toggle('nav-group-active', btn.dataset.group === activeGroup);
+      });
+
+      if (window.location.hash !== `#${targetPage}`) {
+        history.replaceState(null, '', `#${targetPage}`);
+      }
+
+      mainHeader.classList.remove('nav-hidden');
+
+      if (subSection && targetPage === 'ways-to-contribute') {
+        setTimeout(() => {
+          const el = document.getElementById(`contrib-${subSection}`);
+          if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }, 60);
+      } else {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+    }
+
+    // 3. Interactive Audience Tabs (Exact Original Wording)
+    const audienceData = {
+      youth: [
+        {
+          eyebrow: "OUR WORK — WE CHANGE LIVES",
+          title: "With Youth (Ages 14–24)",
+          text: "With youth ages 14–24, we nurture self-awareness, confidence, and possibility, helping them discover and achieve goals they may have never thought possible."
+        },
+        {
+          eyebrow: "HOW WE DO IT — WE FOCUS ON FUTURE POSSIBILITIES",
+          title: "Safe, Engaging Spaces",
+          text: "We create safe, engaging spaces through small group workshops, one-on-one coaching, weekend retreats, and hybrid sessions. Here, young people can explore new possibilities, break old patterns, and build the courage to take positive steps forward."
+        },
+        {
+          eyebrow: "OUR OUTCOMES — UNPRECEDENTED RESULTS",
+          title: "Measurable Growth",
+          text: "Independent evaluations show participants demonstrate measurable growth in self-worth, confidence, and resilience. Many report improved decision-making skills and a renewed sense of pride in contributing to their families, schools, and communities."
+        }
+      ],
+      parents: [
+        {
+          eyebrow: "OUR WORK — WE CHANGE LIVES",
+          title: "With Parents",
+          text: "With parents, we offer guidance and support to strengthen their skills, so they can create new opportunities and brighter futures for their children."
+        },
+        {
+          eyebrow: "HOW WE DO IT — WE FOCUS ON FUTURE POSSIBILITIES",
+          title: "Supportive Workshops & Coaching",
+          text: "We offer supportive workshops and coaching that help parents reimagine their role, strengthen communication, and discover fresh approaches to guiding their children toward success."
+        },
+        {
+          eyebrow: "OUR OUTCOMES — UNPRECEDENTED RESULTS",
+          title: "Strengthened Relationships",
+          text: "Families report strengthened relationships and improved communication, resulting in more supportive home environments and better outcomes for their children."
+        }
+      ],
+      pros: [
+        {
+          eyebrow: "OUR WORK — WE CHANGE LIVES",
+          title: "With Youth Service Professionals",
+          text: "With Youth Service Professionals, we provide tools and training to deepen their impact and better support young people navigating challenges."
+        },
+        {
+          eyebrow: "HOW WE DO IT — WE FOCUS ON FUTURE POSSIBILITIES",
+          title: "Tools, Training & Reflective Spaces",
+          text: "We provide tools, training, and reflective spaces that expand their skills, encourage new perspectives, and deepen their impact when working with young people navigating challenges."
+        },
+        {
+          eyebrow: "OUR OUTCOMES — UNPRECEDENTED RESULTS",
+          title: "Increased Competency & Effectiveness",
+          text: "Professionals who complete our trainings demonstrate increased competency, confidence, and effectiveness in working with at-risk youth."
+        }
+      ]
+    };
+
+    function switchAudienceTab(key) {
+      document.querySelectorAll('.audience-tab-btn').forEach((btn) => {
+        const isSelected = btn.id === `tab-audience-${key}`;
+        btn.setAttribute('aria-selected', isSelected);
+        btn.className = isSelected
+          ? 'audience-tab-btn px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold bg-brandPurple text-white transition-all'
+          : 'audience-tab-btn px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold text-brandPurple-deep hover:text-brandPurple transition-all';
+      });
+
+      const container = document.getElementById('audienceImpactContent');
+      container.innerHTML = audienceData[key].map((col, idx) => `
+        <div class="space-y-3 ${idx === 1 ? 'md:border-x md:border-brandPurple-border md:px-8' : ''}">
+          <p class="text-[11px] font-bold uppercase tracking-widest ${idx === 1 ? 'text-brandGold-dark' : 'text-brandPurple'}">${col.eyebrow}</p>
+          <h3 class="font-display font-bold text-xl text-brandPurple-deep">${col.title}</h3>
+          <p class="text-sm sm:text-base text-brandPurple-muted leading-relaxed">${col.text}</p>
+        </div>
+      `).join('');
+    }
+
+    // 4. Testimonial Spotlight Carousel
+    const testimonialsList = [
+      {
+        name: "Luther Garrison",
+        role: "Juvenile Probation Officer",
+        shortQuote: "“Unlocking Futures has significantly reduced the number of youth returning to the juvenile justice system…”",
+        fullQuote: "“Unlocking Futures has significantly reduced the number of youth returning to the juvenile justice system. By meeting young people with dignity, accountability, and genuine belief in their potential, Unlocking Futures helps them envision and build a future beyond the justice system.”"
+      },
+      {
+        name: "Hon. Sherri Eisenpress",
+        role: "Family Court Judge",
+        shortQuote: "“The work that Unlocking Futures does is...nothing short of life saving.”",
+        fullQuote: "“The work that Unlocking Futures does is...nothing short of life saving. Time and again, young people and families enter these workshops facing immense challenges and emerge with renewed confidence, stronger family bonds, and a clear path forward.”"
+      },
+      {
+        name: "Professor Willie Tolliver",
+        role: "School of Social Work, Hunter College",
+        shortQuote: "“Unlocking Futures supports youth in gaining freedom from their narratives of gloom and impossibility. Youth break with their past narratives…”",
+        fullQuote: "“Unlocking Futures supports youth in gaining freedom from their narratives of gloom and impossibility. Youth break with their past narratives, discover their own agency, and step into leadership within their families, schools, and communities.”"
+      }
+    ];
+
+    let currentTestimonialIdx = 0;
+
+    function setTestimonial(idx) {
+      currentTestimonialIdx = idx;
+      const item = testimonialsList[idx];
+      document.getElementById('spotlightQuote').textContent = item.shortQuote;
+      document.getElementById('spotlightAuthor').textContent = item.name;
+      document.getElementById('spotlightRole').textContent = item.role;
+
+      [0, 1, 2].forEach((i) => {
+        const dot = document.getElementById(`t-dot-${i}`);
+        if (dot) dot.className = i === idx ? 'w-6 h-2.5 rounded-full bg-brandPurple transition-all' : 'w-2.5 h-2.5 rounded-full bg-brandPurple/25 transition-all';
+      });
+    }
+
+    function prevTestimonial() {
+      setTestimonial((currentTestimonialIdx - 1 + testimonialsList.length) % testimonialsList.length);
+    }
+
+    function nextTestimonial() {
+      setTestimonial((currentTestimonialIdx + 1) % testimonialsList.length);
+    }
+
+    function openTestimonialModal(idx) {
+      const item = testimonialsList[idx];
+      document.getElementById('testimonialModalName').textContent = item.name;
+      document.getElementById('testimonialModalRole').textContent = item.role;
+      document.getElementById('testimonialModalQuote').textContent = item.fullQuote;
+      openModal('testimonialModal');
+    }
+
+    // 5. Expandable Corporate Funders
+    const fundersList = [
+      "Making a Difference Foundation", "Two West Foundation", "Forest Electric", "AIDP",
+      "Con Edison", "Bader Charitable", "Signature Bank", "O'Neil Foundation",
+      "Macy's Warriors Way", "Sheehan Family Foundation", "Ron's Trucking Corp.", "Triseacht",
+      "Waldorf Demolition", "Donnelly", "An Equan Company", "Manhattan Mechanical Services JT Magen",
+      "NYC Gives", "Charles Lafitte", "New York Women's Foundation", "Prudential",
+      "NY Community Trust", "Pinkerton Foundation", "Cummings Memorial Fund", "Patrina Foundation",
+      "Kensworth Consulting", "Barstool", "Renteq Rentals", "Sherwin Williams Paints",
+      "Girls of Color Grant", "Rockland BOSCES Foundation", "Hibachi Foundation", "The Warner Fund",
+      "Ford Foundation", "NY Light Source", "Badgeley", "American Eagle",
+      "Techno Acoustics", "Communities of Color Fund", "Kleinknecht Electric", "Top Rock Interiors",
+      "ETS Risk Management", "Citrus Fruits"
+    ];
+
+    let fundersExpanded = false;
+    function toggleHomeFunders() {
+      fundersExpanded = !fundersExpanded;
+      const preview = document.getElementById('homeFundersPreview');
+      const all = document.getElementById('homeFundersAll');
+      const btn = document.getElementById('toggleFundersBtn');
+
+      if (fundersExpanded) {
+        preview.classList.add('hidden');
+        all.classList.remove('hidden');
+        btn.textContent = 'Show Fewer Funders';
+      } else {
+        preview.classList.remove('hidden');
+        all.classList.add('hidden');
+        btn.textContent = 'View All Corporate Funders';
+      }
+    }
+
+    // 6. Events Renderer
+    const upcomingEvents = [
+      {
+        dateBadge: "DEC 12, 2026",
+        category: "youth",
+        categoryLabel: "Youth (14–24)",
+        title: "Winter Possibility Leadership Intensive & Alumni Reunion",
+        location: "485 Madison Ave, Suite 708, New York, NY 10022",
+        summary: "An interactive workshop bringing together new youth cohorts and alumni mentors to map academic, career, and personal goals."
+      },
+      {
+        dateBadge: "JAN 16, 2027",
+        category: "parents",
+        categoryLabel: "Parents",
+        title: "It’s About Us Too: Family Communication Workshop",
+        location: "Hybrid (NYC Center & Live Zoom)",
+        summary: "Supportive workshop helping parents reimagine their role, strengthen communication, and discover fresh approaches to guiding their children toward success."
+      },
+      {
+        dateBadge: "FEB 06, 2027",
+        category: "pros",
+        categoryLabel: "Professionals",
+        title: "Curriculum For Possibilities: Youth Service Professional Training",
+        location: "New York, NY",
+        summary: "Hands-on training providing tools and reflective spaces that expand skills and deepen impact when working with young people navigating challenges."
+      },
+      {
+        dateBadge: "MAR 19–21, 2027",
+        category: "youth",
+        categoryLabel: "Youth (14–24)",
+        title: "Spring Weekend Possibility Retreat",
+        location: "Hudson Valley Retreat Center",
+        summary: "Immersive weekend retreat where young people explore new possibilities, break old patterns, and build the courage to take positive steps forward."
+      }
+    ];
+
+    function renderEvents(filter = 'all') {
+      const container = document.getElementById('eventsListContainer');
+      if (!container) return;
+      const items = filter === 'all' ? upcomingEvents : upcomingEvents.filter((e) => e.category === filter);
+      container.innerHTML = items.map((ev) => `
+        <article class="py-8 flex flex-col md:flex-row md:items-center justify-between gap-6">
+          <div class="space-y-1.5 prose-width">
+            <p class="text-xs font-bold uppercase tracking-wider text-brandPurple">${ev.dateBadge} &nbsp;•&nbsp; ${ev.categoryLabel}</p>
+            <h2 class="font-display font-bold text-xl text-brandPurple-deep">${ev.title}</h2>
+            <p class="text-xs font-semibold text-brandGold-dark">${ev.location}</p>
+            <p class="text-sm text-brandPurple-muted leading-relaxed pt-1">${ev.summary}</p>
+          </div>
+          <button type="button" onclick="openEventRsvp('${ev.title.replace(/'/g, "\\'")}', '${ev.dateBadge} • ${ev.location.replace(/'/g, "\\'")}')" class="px-6 py-3 rounded-full gold-gradient-bg text-white font-bold text-xs uppercase tracking-wider shrink-0 self-start md:self-center">
+            RSVP
+          </button>
+        </article>
+      `).join('');
+    }
+
+    function filterEvents(cat) {
+      document.querySelectorAll('.ev-filter-btn').forEach((b) => {
+        b.className = 'ev-filter-btn px-4 py-2 rounded-full text-xs font-bold bg-brandPurple-soft text-brandPurple-deep';
+      });
+      const active = document.getElementById(`ev-filter-${cat}`);
+      if (active) active.className = 'ev-filter-btn px-4 py-2 rounded-full text-xs font-bold bg-brandPurple text-white';
+      renderEvents(cat);
+    }
+
+    function openEventRsvp(title, meta) {
+      document.getElementById('rsvpEventTitle').textContent = title;
+      document.getElementById('rsvpEventDate').textContent = meta;
+      document.getElementById('rsvpConfirmMsg').classList.add('hidden');
+      openModal('eventRsvpModal');
+    }
+
+    // 7. Blog Section Renderer
+    const blogArticles = [
+      {
+        id: 0,
+        category: "Student Success Stories",
+        title: "From Justice-Involved to First-Generation College Graduate: Marcus’s Journey",
+        date: "November 2026",
+        img: "https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=900&q=80",
+        excerpt: "How separating himself from past narratives of impossibility helped Marcus persist through LEAP! College Retention and mentor incoming NYC cohorts.",
+        body: [
+          "When Marcus first entered an Unlocking Futures small group workshop at age 17, he believed his past mistakes had permanently closed the door on higher education.",
+          "Through the Curriculum For Possibilities, Marcus learned to distinguish his core potential from external setbacks. With one-on-one coaching and weekend retreat support, he earned his high school diploma and enrolled in college.",
+          "Today, Marcus returns to lead workshops for incoming youth ages 14–24—demonstrating why Youth Are Key."
+        ]
+      },
+      {
+        id: 1,
+        category: "Milestones & Accomplishments",
+        title: "Celebrating Nearly 40 Years & 12,000 Youth and Families Empowered",
+        date: "October 2026",
+        img: "https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=900&q=80",
+        excerpt: "Reflecting on four decades of measurable impact—a 20% rearrest rate versus the 70%+ national average and 77% graduation and positive life outcomes.",
+        body: [
+          "For nearly 40 years, Unlocking Futures has empowered youth and families to transform struggle into strength, healing into hope, and possibility into reality.",
+          "Across schools, community colleges, foster care agencies, shelters, and probation partnerships, independent evaluations continue to validate our approach: participants achieve a 20% rearrest rate compared to the 70%+ national average and a 77% success rate."
+        ]
+      },
+      {
+        id: 2,
+        category: "New Initiatives",
+        title: "Expanding Hybrid Coaching & Parent-Youth Workshops Across NYC",
+        date: "September 2026",
+        img: "https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?auto=format&fit=crop&w=900&q=80",
+        excerpt: "Our newest initiative blends in-person workshops with flexible hybrid coaching sessions so working parents and students stay connected year-round.",
+        body: [
+          "Families today balance demanding work schedules, school commitments, and community pressures. To make sure every family belongs at the table with us, Unlocking Futures has expanded its hybrid coaching model.",
+          "Through It’s About Us Too, parents and teens participate in guided communication labs that strengthen home environments and build mutual trust."
+        ]
+      },
+      {
+        id: 3,
+        category: "Event Recaps",
+        title: "Event Recap: Fall Youth Leadership Summit & Educator Forum",
+        date: "August 2026",
+        img: "https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&w=900&q=80",
+        excerpt: "Highlights from our NYC gathering uniting high school student leaders, alumni speakers, and Youth Service Professionals.",
+        body: [
+          "Over 140 students, parents, educators, and community partners gathered in New York City for our Fall Youth Leadership Summit.",
+          "Youth alumni led experiential 'Try-On' role-play demonstrations, illustrating how young people build the courage to take positive steps forward when given safe, supportive spaces."
+        ]
+      }
+    ];
+
+    function renderBlogPosts(category = 'all') {
+      const grid = document.getElementById('blogPostsGrid');
+      if (!grid) return;
+      const filtered = category === 'all' ? blogArticles : blogArticles.filter((a) => a.category === category);
+      grid.innerHTML = filtered.map((article) => `
+        <article class="space-y-4">
+          <img src="${article.img}" alt="${article.title}" class="w-full h-56 object-cover rounded-3xl" />
+          <div class="space-y-2">
+            <p class="text-xs font-bold uppercase tracking-wider text-brandPurple">${article.category} &nbsp;•&nbsp; ${article.date}</p>
+            <h2 class="font-display font-bold text-xl text-brandPurple-deep leading-snug">${article.title}</h2>
+            <p class="text-sm text-brandPurple-muted leading-relaxed">${article.excerpt}</p>
+            <button type="button" onclick="openBlogArticle(${article.id})" class="pt-1 inline-block text-sm font-bold text-brandGold-dark hover:text-brandPurple">
+              Read Article &rarr;
+            </button>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    function filterBlog(cat) {
+      document.querySelectorAll('.blog-cat-btn').forEach((b) => {
+        b.className = 'blog-cat-btn px-4 py-2 rounded-full text-xs font-bold bg-brandPurple-soft text-brandPurple-deep';
+      });
+      const map = {
+        'all': 'blog-cat-all',
+        'Student Success Stories': 'blog-cat-stories',
+        'New Initiatives': 'blog-cat-initiatives',
+        'Event Recaps': 'blog-cat-recaps',
+        'Milestones & Accomplishments': 'blog-cat-milestones'
+      };
+      const btn = document.getElementById(map[cat]);
+      if (btn) btn.className = 'blog-cat-btn px-4 py-2 rounded-full text-xs font-bold bg-brandPurple text-white';
+      renderBlogPosts(cat);
+    }
+
+    function openBlogArticle(id) {
+      const article = blogArticles.find((a) => a.id === id);
+      if (!article) return;
+      document.getElementById('blogModalCat').textContent = article.category;
+      document.getElementById('blogModalTitle').textContent = article.title;
+      document.getElementById('blogModalMeta').textContent = article.date;
+      document.getElementById('blogModalImg').src = article.img;
+      document.getElementById('blogModalBody').innerHTML = article.body.map((p) => `<p>${p}</p>`).join('');
+      openModal('blogArticleModal');
+    }
+
+    // 8. Modals & Helpers
+    function openModal(modalId) {
+      closeAllModals(false);
+      const backdrop = document.getElementById('modalBackdrop');
+      const modal = document.getElementById(modalId);
+      if (!modal) return;
+      backdrop.classList.remove('hidden');
+      requestAnimationFrame(() => backdrop.classList.remove('opacity-0'));
+      modal.classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeAllModals(restoreScroll = true) {
+      const backdrop = document.getElementById('modalBackdrop');
+      backdrop.classList.add('opacity-0');
+      setTimeout(() => backdrop.classList.add('hidden'), 180);
+      document.querySelectorAll('.app-modal').forEach((m) => m.classList.add('hidden'));
+      if (restoreScroll) document.body.style.overflow = '';
+    }
+
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeAllModals(); });
+
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    mobileMenuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+    function closeMobileMenu() { mobileMenu.classList.add('hidden'); }
+
+    function selectPageDonateAmt(amt) {
+      document.getElementById('pageDonateInput').value = amt;
+      document.querySelectorAll('.p-amt-btn').forEach((b) => {
+        b.className = b.textContent.trim() === `$${amt}`
+          ? 'p-amt-btn py-2.5 rounded-full bg-brandPurple text-white font-bold text-sm'
+          : 'p-amt-btn py-2.5 rounded-full bg-white border border-brandGold-border font-bold text-sm text-brandPurple-deep';
+      });
+    }
+
+    function handleSimpleModalSubmit(e, msgId) {
+      e.preventDefault();
+      document.getElementById(msgId).classList.remove('hidden');
+    }
+
+    function handleContactSubmit(e) {
+      e.preventDefault();
+      document.getElementById('contactConfirmation').classList.remove('hidden');
+      e.target.reset();
+    }
+
+    // 9. Initialize
+    document.addEventListener('DOMContentLoaded', () => {
+      switchAudienceTab('youth');
+      setTestimonial(0);
+      renderEvents('all');
+      renderBlogPosts('all');
+
+      const allGrid = document.getElementById('homeFundersAll');
+      if (allGrid) {
+        allGrid.innerHTML = fundersList.map((name) => `
+          <div class="px-3.5 py-2.5 rounded-2xl bg-brandPurple-soft/60 text-xs font-medium text-brandPurple-deep">${name}</div>
+        `).join('');
+      }
+
+      const initialHash = window.location.hash.replace('#', '');
+      navigateTo(pageToGroup[initialHash] ? initialHash : 'home');
+    });
+  </script>
+</body>
+</html>
